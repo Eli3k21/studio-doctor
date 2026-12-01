@@ -10,7 +10,7 @@ Tested on five of Roblox's own templates with zero false alarms, scanning up to 
 
 ## Download and install
 
-1. **Download** `StudioDoctor.plugin.lua` from the **v1.2.0-beta** release: [GITHUB RELEASE LINK]. The full guide, `README_BETA.md`, is attached to the same release.
+1. **Download** `StudioDoctor.plugin.lua` from the **v1.2.0-beta** release: https://github.com/Eli3k21/studio-doctor/releases/tag/v1.2.0-beta The full guide, `README_BETA.md`, is attached to the same release.
 2. **Check the file.** Its SHA-256 must be:
    ```
    E0B6962533F090DC941A003B5D826FA574E5C6F4994E93A66973334B835A5ABC
